@@ -1,0 +1,14 @@
+# Binaries and object files
+tefs
+*.o
+*.out
+
+# Hidden system / environment files
+.DS_Store
+.vscode/
+.idea/
+
+# Local test directories (Do NOT upload your actual test vaults!)
+.hidden_store/
+secure_vault/
+
